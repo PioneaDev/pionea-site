@@ -96,7 +96,7 @@ section{padding-block:clamp(44px,6vw,84px)}
 .credit{font-family:var(--sans);font-size:.95rem;color:var(--soft);margin:16px 0 0}
 
 /* studio */
-.studio{display:grid;gap:28px 64px}
+.studio{display:grid;gap:28px 64px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:900px){.studio{grid-template-columns:.8fr 1.2fr}}
 .studio p{margin:0 0 1.1em;max-width:36em}
 .facts{margin:28px 0 0;font-family:var(--sans);font-size:1rem}
@@ -157,3 +157,10 @@ footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 
 footer a{color:var(--soft);margin-right:20px;text-decoration:none}
 footer a:hover{color:var(--basalt);text-decoration:underline}
 footer p{margin:14px 0 0}
+/* Jeux en mode paysage (Driftborne) */
+.phone.land{border-radius:26px}.phone.land img{border-radius:19px}
+.hero .phone.land{width:100%;max-width:640px;margin-inline:auto}
+.shots.land figure.item{flex:0 0 min(82vw,440px)}
+@media (min-width:980px){.shots.land{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 28px}.shots.land figure.item{max-width:none}.shots.land figure.item:nth-child(even){margin-top:0}}
+/* Petits écrans : l'en-tête tient sur la largeur */
+@media (max-width:480px){.top{flex-wrap:wrap;gap:12px 10px}.top nav{gap:16px}.facts div{grid-template-columns:110px minmax(0,1fr)}.facts dd{overflow-wrap:anywhere}.info,.prose table{table-layout:fixed}.info td,.prose td{overflow-wrap:anywhere}}
