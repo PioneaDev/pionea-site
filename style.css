@@ -147,7 +147,7 @@ section{padding-block:clamp(44px,6vw,84px)}
 .timeline h3{margin:.35em 0 .2em;font-size:1.35rem;letter-spacing:-.02em}
 .timeline p{margin:0;color:var(--soft);max-width:26em;font-family:var(--serif)}
 @media (min-width:760px){
-  .timeline{grid-template-columns:repeat(2,1fr);gap:48px;border-left:0;padding-left:0;border-top:2px solid var(--basalt);padding-top:34px;margin-top:30px}
+  .timeline{grid-auto-flow:column;grid-auto-columns:1fr;gap:40px;border-left:0;padding-left:0;border-top:2px solid var(--basalt);padding-top:34px;margin-top:30px}
   .timeline li::before{left:0;top:-43px}
 }
 
