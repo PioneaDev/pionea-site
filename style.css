@@ -165,3 +165,13 @@ footer p{margin:14px 0 0}
 /* Petits écrans : l'en-tête tient sur la largeur */
 @media (max-width:480px){.top{flex-wrap:wrap;gap:12px 10px}.top nav{gap:16px}.facts div{grid-template-columns:110px minmax(0,1fr)}.facts dd{overflow-wrap:anywhere}.info,.prose table{table-layout:fixed}.info td,.prose td{overflow-wrap:anywhere}}
 footer .cols>div:first-child{display:flex;flex-wrap:wrap;gap:8px 20px}footer .cols>div:first-child a{margin-right:0}
+
+/* bandeau Discord (accueil) */
+.discord{display:grid;gap:20px 32px;align-items:center;grid-template-columns:minmax(0,1fr);margin:clamp(8px,2vw,20px) 0 clamp(48px,7vw,88px);padding:clamp(26px,4vw,44px);border-radius:28px;background:#5865F2;color:#fff}
+@media (min-width:760px){.discord{grid-template-columns:auto 1fr auto}}
+.discord-logo{width:clamp(56px,7vw,84px);height:auto;display:block}
+.discord h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.8rem)}
+.discord p{margin:10px 0 0;max-width:34em;color:rgba(255,255,255,.88)}
+.discord .btn{font-family:var(--sans);background:#fff;color:#23272A;border-color:#fff;font-size:1.12rem;padding:1rem 1.7rem;justify-self:start}
+.discord .btn:hover{background:var(--basalt);border-color:var(--basalt);color:#fff}
+.discord .btn:focus-visible{outline-color:#fff}
